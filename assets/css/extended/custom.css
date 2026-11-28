@@ -1,0 +1,13 @@
+/* PaperMod only greys list pages (body.list); give single pages the same background. */
+body {
+    background: var(--code-bg);
+}
+
+[data-theme="dark"] body {
+    background: var(--theme);
+}
+
+/* Inline code uses --code-bg too, so darken it slightly to stay visible on the grey page. */
+:root:not([data-theme="dark"]) .post-content code {
+    background: var(--tertiary);
+}
